@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sushma Thummalapally 👋
 
-<!--
-**sushmaathummalapally/sushmaathummalapally** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data & Business Analyst
 
-Here are some ideas to get you started:
+I am a Data and Business Analyst with 4+ years of experience transforming complex data into actionable business insights. I specialize in data analysis, business intelligence, dashboard development, reporting automation, data quality, and stakeholder requirements.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+* **Data Analysis:** SQL, Python, Pandas, NumPy and Excel
+* **Business Intelligence:** Power BI, DAX, Tableau and SSRS
+* **Data Platforms:** SQL Server, Snowflake and AWS Redshift
+* **Data Engineering:** ETL/ELT, SSIS, data validation and dimensional modeling
+* **Business Analysis:** Requirements gathering, process mapping, user stories and UAT
+* **Analytics:** KPI reporting, trend analysis and root-cause analysis
+* **AI:** ChatGPT and Microsoft Copilot-assisted analytics
+
+### Featured Projects
+
+My data analytics and business intelligence projects are coming soon.
+
+### Connect With Me
+
+* [LinkedIn](https://www.linkedin.com/in/sushmathummalapally/)
+* Email: [sushmaathummalapally@gmail.com](mailto:sushmaathummalapally@gmail.com)
+* Location: Greater Boston, Massachusetts
